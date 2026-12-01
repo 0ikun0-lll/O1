@@ -296,7 +296,7 @@ class FeatureBuilder:
     """在 train 上拟合全部编码器，并分别生成 train（OOF 目标编码）与 test 特征。"""
 
     def __init__(self, te_cols=TE_COLS, cat_cols=CAT_COLS, num_cols=NUM_COLS,
-                 smoothing=20.0, n_svd=48, min_df=2, n_folds=5, seed=0):
+                 smoothing=40.0, n_svd=48, min_df=2, n_folds=5, seed=0):
         self.te_cols = list(te_cols)
         self.cat_cols = list(cat_cols)
         self.num_cols = list(num_cols)
